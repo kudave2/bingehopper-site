@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Support &amp; FAQ — FlixShifter</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #0f172a;
+      --card: #1e293b;
+      --border: #334155;
+      --text: #f8fafc;
+      --muted: #94a3b8;
+      --accent: #38bdf8;
+    }
+    @media (prefers-color-scheme: light) {
+      :root {
+        --bg: #f8fafc;
+        --card: #ffffff;
+        --border: #e2e8f0;
+        --text: #0f172a;
+        --muted: #475569;
+        --accent: #0284c7;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    .container {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 36px 20px 64px;
+    }
+    nav {
+      margin-bottom: 24px;
+      font-size: 0.9rem;
+    }
+    nav a {
+      color: var(--accent);
+      text-decoration: none;
+      margin-right: 16px;
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: 2rem;
+    }
+    p.lead {
+      color: var(--muted);
+      margin: 0 0 28px;
+    }
+    section {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 20px 22px;
+      margin-bottom: 16px;
+    }
+    h2 {
+      margin: 0 0 8px;
+      font-size: 1.1rem;
+      color: var(--accent);
+    }
+    p {
+      margin: 0 0 10px;
+    }
+    p:last-child { margin-bottom: 0; }
+    a { color: var(--accent); }
+    .btn {
+      display: inline-block;
+      margin-top: 8px;
+      padding: 10px 16px;
+      background: var(--accent);
+      color: #0f172a;
+      font-weight: 700;
+      text-decoration: none;
+      border-radius: 8px;
+    }
+    footer {
+      margin-top: 32px;
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <nav>
+      <a href="index.html">&larr; FlixShifter Home</a>
+      <a href="privacy.html">Privacy Policy</a>
+    </nav>
+
+    <h1>FlixShifter Support</h1>
+    <p class="lead">Need help with FlixShifter on iOS or Android? Check the common questions below or submit a support request.</p>
+
+    <section>
+      <h2>How do I manage or cancel my FlixShifter Premium subscription?</h2>
+      <p><strong>On iOS:</strong> Open the <em>Profile</em> tab and tap <strong>Manage</strong> on your Premium card, or go to iOS <em>Settings &rarr; Apple ID &rarr; Subscriptions &rarr; FlixShifter</em>.</p>
+      <p><strong>On Android:</strong> Open the Google Play Store &rarr; tap your profile icon &rarr; <em>Payments &amp; subscriptions &rarr; Subscriptions &rarr; FlixShifter</em>.</p>
+    </section>
+
+    <section>
+      <h2>How do I restore my Premium subscription on a new device?</h2>
+      <p>Open the <em>Profile</em> tab, tap <strong>Go Premium</strong>, and select <strong>Restore Purchases</strong>. Make sure you are signed in with the same Apple ID or Google account used to subscribe.</p>
+    </section>
+
+    <section>
+      <h2>How does Household Sync work?</h2>
+      <p>Connect both devices to the same Wi-Fi network and open the <em>Profile &rarr; Household Sync</em> section. One device acts as the <strong>Host</strong> and displays a pairing code; the other device joins as a <strong>Member</strong>. Watchlist updates and streaming schedules then sync directly over your local Wi-Fi.</p>
+    </section>
+
+    <section>
+      <h2>How do I back up or transfer my Watchlist between iOS and Android?</h2>
+      <p>Go to <em>Profile &rarr; Data Backup</em> and choose <strong>Export JSON</strong>. Save the `.json` file and use <strong>Import JSON</strong> on your other iOS or Android device.</p>
+    </section>
+
+    <section>
+      <h2>Voice Remote isn't hearing my commands</h2>
+      <p>Ensure both <strong>Microphone</strong> and <strong>Speech Recognition</strong> permissions are enabled for FlixShifter in your device Settings. Tap the microphone icon in the top bar of any screen to start listening.</p>
+    </section>
+
+    <section>
+      <h2>Contact Support / Report a Bug</h2>
+      <p>If you run into a bug, missing show metadata, or have a feature request, please open a ticket on our GitHub support tracker and include your device model and app version:</p>
+      <a class="btn" href="https://github.com/kudave2/FlixShifteriOS/issues/new">Submit a Support Request</a>
+    </section>
+
+    <footer>
+      <p>This product uses the TMDB API but is not endorsed or certified by TMDB.</p>
+      <p>&copy; 2026 FlixShifter. All rights reserved.</p>
+    </footer>
+  </div>
+</body>
+</html>
