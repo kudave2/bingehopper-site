@@ -3,137 +3,188 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Support &amp; FAQ — BingeHopper</title>
-  <style>
-    :root {
-      color-scheme: light dark;
-      --bg: #0f172a;
-      --card: #1e293b;
-      --border: #334155;
-      --text: #f8fafc;
-      --muted: #94a3b8;
-      --accent: #38bdf8;
-    }
-    @media (prefers-color-scheme: light) {
-      :root {
-        --bg: #f8fafc;
-        --card: #ffffff;
-        --border: #e2e8f0;
-        --text: #0f172a;
-        --muted: #475569;
-        --accent: #0284c7;
-      }
-    }
-    * { box-sizing: border-box; }
-    body {
-      margin: 0;
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-      background: var(--bg);
-      color: var(--text);
-      line-height: 1.65;
-    }
-    .container {
-      max-width: 760px;
-      margin: 0 auto;
-      padding: 36px 20px 64px;
-    }
-    nav {
-      margin-bottom: 24px;
-      font-size: 0.9rem;
-    }
-    nav a {
-      color: var(--accent);
-      text-decoration: none;
-      margin-right: 16px;
-    }
-    h1 {
-      margin: 0 0 8px;
-      font-size: 2rem;
-    }
-    p.lead {
-      color: var(--muted);
-      margin: 0 0 28px;
-    }
-    section {
-      background: var(--card);
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 20px 22px;
-      margin-bottom: 16px;
-    }
-    h2 {
-      margin: 0 0 8px;
-      font-size: 1.1rem;
-      color: var(--accent);
-    }
-    p {
-      margin: 0 0 10px;
-    }
-    p:last-child { margin-bottom: 0; }
-    a { color: var(--accent); }
-    .btn {
-      display: inline-block;
-      margin-top: 8px;
-      padding: 10px 16px;
-      background: var(--accent);
-      color: #0f172a;
-      font-weight: 700;
-      text-decoration: none;
-      border-radius: 8px;
-    }
-    footer {
-      margin-top: 32px;
-      font-size: 0.85rem;
-      color: var(--muted);
-    }
-  </style>
+  <title>Help &amp; FAQs — BingeHopper (Coming Soon)</title>
+  <meta name="description" content="Help, frequently asked questions, beta testing status, and support contact for BingeHopper on iOS and Android.">
+  <link rel="icon" type="image/png" href="assets/icon.png">
+  <link rel="stylesheet" href="assets/styles.css">
+  <script src="assets/site.js"></script>
 </head>
 <body>
-  <div class="container">
-    <nav>
-      <a href="index.html">&larr; BingeHopper Home</a>
-      <a href="privacy.html">Privacy Policy</a>
-    </nav>
-
-    <h1>BingeHopper Support</h1>
-    <p class="lead">Need help with BingeHopper on iOS or Android? Check the common questions below or submit a support request.</p>
-
-    <section>
-      <h2>How do I manage or cancel my BingeHopper Premium subscription?</h2>
-      <p><strong>On iOS:</strong> Open the <em>Profile</em> tab and tap <strong>Manage</strong> on your Premium card, or go to iOS <em>Settings &rarr; Apple ID &rarr; Subscriptions &rarr; BingeHopper</em>.</p>
-      <p><strong>On Android:</strong> Open the Google Play Store &rarr; tap your profile icon &rarr; <em>Payments &amp; subscriptions &rarr; Subscriptions &rarr; BingeHopper</em>.</p>
-    </section>
-
-    <section>
-      <h2>How do I restore my Premium subscription on a new device?</h2>
-      <p>Open the <em>Profile</em> tab, tap <strong>Go Premium</strong>, and select <strong>Restore Purchases</strong>. Make sure you are signed in with the same Apple ID or Google account used to subscribe.</p>
-    </section>
-
-    <section>
-      <h2>How does Household Sync work?</h2>
-      <p>Connect both devices to the same Wi-Fi network and open the <em>Profile &rarr; Household Sync</em> section. One device acts as the <strong>Host</strong> and displays a pairing code; the other device joins as a <strong>Member</strong>. Watchlist updates and streaming schedules then sync directly over your local Wi-Fi.</p>
-    </section>
-
-    <section>
-      <h2>How do I back up or transfer my Watchlist between iOS and Android?</h2>
-      <p>Go to <em>Profile &rarr; Data Backup</em> and choose <strong>Export JSON</strong>. Save the `.json` file and use <strong>Import JSON</strong> on your other iOS or Android device.</p>
-    </section>
-
-    <section>
-      <h2>Voice Remote isn't hearing my commands</h2>
-      <p>Ensure both <strong>Microphone</strong> and <strong>Speech Recognition</strong> permissions are enabled for BingeHopper in your device Settings. Tap the microphone icon in the top bar of any screen to start listening.</p>
-    </section>
-
-    <section>
-      <h2>Contact Support / Report a Bug</h2>
-      <p>If you run into a bug, missing show metadata, or have a feature request, please open a ticket on our GitHub support tracker and include your device model and app version:</p>
-      <a class="btn" href="https://github.com/kudave2/bingehopper-site/issues/new">Submit a Support Request</a>
-    </section>
-
-    <footer>
-      <p>This product uses the TMDB API but is not endorsed or certified by TMDB.</p>
-      <p>&copy; 2026 BingeHopper. All rights reserved.</p>
-    </footer>
+  <div class="status-banner" role="status">
+    <div class="status-banner-inner">
+      <span class="status-pill"><span class="status-dot"></span>Coming Soon</span>
+      <span><strong>Testing in Progress:</strong> BingeHopper is currently in closed testing and not yet publicly available.</span>
+    </div>
   </div>
+
+  <header class="site-header">
+    <div class="nav-inner">
+      <a class="brand" href="index.html">
+        <img src="assets/icon.png" alt="BingeHopper icon">
+        <span>BingeHopper</span>
+        <span class="brand-tag">Coming Soon</span>
+      </a>
+      <nav class="nav-links" id="nav-links" aria-label="Primary">
+        <a href="index.html">Home</a>
+        <a href="screens.html">Sample Screens</a>
+        <a href="examples.html">Use Examples</a>
+        <a href="support.html" class="active">Help &amp; FAQs</a>
+        <a href="privacy.html">Privacy</a>
+      </nav>
+      <div class="nav-actions">
+        <button id="theme-toggle" class="icon-btn" type="button">☀️ Light</button>
+        <button id="menu-toggle" class="icon-btn menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links">☰ Menu</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="section">
+    <div class="container-narrow">
+      <div style="margin-bottom: 28px;">
+        <span class="eyebrow">Help Center &amp; FAQs</span>
+        <h1>How can we help?</h1>
+        <p class="lead">Answers to common questions about BingeHopper on iOS and Android, plus testing status and bug reporting.</p>
+      </div>
+
+      <div class="faq-search-wrap">
+        <input type="search" id="faq-search" class="faq-search" placeholder="Search FAQs (e.g., specials, rotation, household sync, backup, beta)..." aria-label="Search FAQs">
+      </div>
+
+      <p id="faq-empty" style="display:none; color:var(--muted); text-align:center; padding:24px 0;">
+        No FAQ matched your search. Try a different keyword or submit a question below.
+      </p>
+
+      <div class="faq-category" id="beta">Release Status &amp; Testing</div>
+
+      <details class="faq-item" open>
+        <summary>Is BingeHopper available to download right now?</summary>
+        <div class="faq-body">
+          <p><strong>Not yet — Coming Soon!</strong> BingeHopper is currently in active closed testing on iOS (TestFlight) and Android. We are polishing features, testing streaming rotation accuracy, and gathering feedback from testers before public launch on the Apple App Store and Google Play Store.</p>
+        </div>
+      </details>
+
+      <details class="faq-item">
+        <summary>How can I report a bug during testing or express interest in beta testing?</summary>
+        <div class="faq-body">
+          <p>Please open a ticket on our <a href="https://github.com/kudave2/bingehopper-site/issues/new">GitHub Support Tracker</a> and let us know whether you're on iOS or Android (plus your device model and app version if reporting a bug).</p>
+        </div>
+      </details>
+
+      <div class="faq-category">Watchlist &amp; Search</div>
+
+      <details class="faq-item">
+        <summary>How do I find TV Specials (like Christmas Specials) when searching?</summary>
+        <div class="faq-body">
+          <p>Search for the parent TV show title (for example, <em>The Other Bennet Sister</em> or <em>Friends</em>). Shows that include Season 0 specials are badged with <strong>includes SPECIALS</strong> right on the search card. Tap the show, expand <strong>Specials</strong>, and select the episodes you want to track.</p>
+        </div>
+      </details>
+
+      <details class="faq-item">
+        <summary>How do Priorities and Priority Weights work?</summary>
+        <div class="faq-body">
+          <p>Every movie or TV show can be tagged as <strong>Must Watch</strong>, <strong>Watch Soon</strong>, or <strong>Watch Later</strong>, and given a <strong>Weight (1–10)</strong>. The Rotation Engine uses both priority and weight to decide which streaming services deliver the highest value for your available watch hours each month.</p>
+        </div>
+      </details>
+
+      <details class="faq-item">
+        <summary>What happens when I finish a season of a TV show?</summary>
+        <div class="faq-body">
+          <p>Completed seasons automatically move to your <strong>Watched</strong> tab archive, while any unwatched or upcoming seasons remain visible under <strong>TV Shows</strong> and <strong>Line Up</strong>.</p>
+        </div>
+      </details>
+
+      <div class="faq-category">Smart Rotation &amp; Analysis</div>
+
+      <details class="faq-item">
+        <summary>What are the Goal Modes (Balanced, Must-Watch, Max Savings)?</summary>
+        <div class="faq-body">
+          <p><strong>Balanced</strong> optimizes all-around value and watchable hours. <strong>Must-Watch</strong> prioritizes your highest-priority shows first. <strong>Max Savings</strong> finds the lowest-cost lineup that still fills your monthly viewing hours.</p>
+        </div>
+      </details>
+
+      <details class="faq-item">
+        <summary>What is the Interactive Rotation Sandbox?</summary>
+        <div class="faq-body">
+          <p>The Sandbox lets you experiment with "what-if" service combinations without changing your real active subscriptions. You can pin favorite services, inspect per-service <strong>$/hr</strong> cost, compare Goal vs. Actual watch pace, and see which titles overflow past 30 days.</p>
+        </div>
+      </details>
+
+      <div class="faq-category">Household Sync, Voice Remote &amp; Backups</div>
+
+      <details class="faq-item">
+        <summary>How does Household Sync work?</summary>
+        <div class="faq-body">
+          <p>Connect both devices to the same Wi-Fi network and open <em>Profile &rarr; Household Sync</em>. One device acts as the <strong>Host</strong> and displays a pairing code; the other device joins as a <strong>Member</strong>. Watchlist updates and streaming schedules then sync directly peer-to-peer over your local Wi-Fi — across both iOS and Android.</p>
+        </div>
+      </details>
+
+      <details class="faq-item">
+        <summary>How do I back up or transfer my Watchlist between iOS and Android?</summary>
+        <div class="faq-body">
+          <p>Go to <em>Profile &rarr; Data Backup</em> and choose <strong>Export JSON</strong>. Save the <code>.json</code> file and use <strong>Import JSON</strong> on your other iOS or Android device.</p>
+        </div>
+      </details>
+
+      <details class="faq-item">
+        <summary>Voice Remote isn't hearing my commands — how do I fix it?</summary>
+        <div class="faq-body">
+          <p>Ensure both <strong>Microphone</strong> and <strong>Speech Recognition</strong> permissions are enabled for BingeHopper in your device Settings. Tap the microphone icon in the top bar of any screen to start listening.</p>
+        </div>
+      </details>
+
+      <div class="faq-category">Subscriptions &amp; Premium (Post-Launch)</div>
+
+      <details class="faq-item">
+        <summary>How do I manage or cancel my BingeHopper Premium subscription?</summary>
+        <div class="faq-body">
+          <p><strong>On iOS:</strong> Open the <em>Profile</em> tab and tap <strong>Manage</strong> on your Premium card, or go to iOS <em>Settings &rarr; Apple ID &rarr; Subscriptions &rarr; BingeHopper</em>.</p>
+          <p><strong>On Android:</strong> Open the Google Play Store &rarr; tap your profile icon &rarr; <em>Payments &amp; subscriptions &rarr; Subscriptions &rarr; BingeHopper</em>.</p>
+        </div>
+      </details>
+
+      <details class="faq-item">
+        <summary>How do I restore my Premium subscription on a new device?</summary>
+        <div class="faq-body">
+          <p>Open the <em>Profile</em> tab, tap <strong>Go Premium</strong>, and select <strong>Restore Purchases</strong>. Make sure you are signed in with the same Apple ID or Google account used to subscribe.</p>
+        </div>
+      </details>
+
+      <div class="notice-box" style="margin-top: 32px;">
+        <div>
+          <h3>Contact Support / Report a Beta Issue</h3>
+          <p>Found a bug during testing, missing show metadata, or have a feature request? Open a ticket on our GitHub support tracker and include your device model and app version.</p>
+        </div>
+        <a class="btn btn-primary" href="https://github.com/kudave2/bingehopper-site/issues/new">Submit Support Request</a>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a class="brand" href="index.html">
+            <img src="assets/icon.png" alt="BingeHopper icon">
+            <span>BingeHopper</span>
+          </a>
+          <p style="margin:8px 0 0; max-width:380px;">
+            Watch More. Pay Less. Rotate Smarter. Currently in closed testing for iOS &amp; Android — coming soon.
+          </p>
+        </div>
+        <div class="footer-links">
+          <a href="index.html">Home</a>
+          <a href="screens.html">Sample Screens</a>
+          <a href="examples.html">Use Examples</a>
+          <a href="support.html">Help &amp; FAQs</a>
+          <a href="privacy.html">Privacy Policy</a>
+          <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Terms (EULA)</a>
+        </div>
+      </div>
+      <div class="footer-legal">
+        <span>This product uses the TMDB API but is not endorsed or certified by TMDB.</span>
+        <span>&copy; 2026 BingeHopper. All rights reserved.</span>
+      </div>
+    </div>
+  </footer>
 </body>
 </html>

@@ -3,129 +3,267 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>BingeHopper — Smart Streaming Rotation & Watchlist</title>
-  <style>
-    :root {
-      color-scheme: light dark;
-      --bg: #0f172a;
-      --card: #1e293b;
-      --border: #334155;
-      --text: #f8fafc;
-      --muted: #94a3b8;
-      --accent: #38bdf8;
-      --accent-2: #22c55e;
-    }
-    @media (prefers-color-scheme: light) {
-      :root {
-        --bg: #f8fafc;
-        --card: #ffffff;
-        --border: #e2e8f0;
-        --text: #0f172a;
-        --muted: #475569;
-        --accent: #0284c7;
-        --accent-2: #15803d;
-      }
-    }
-    * { box-sizing: border-box; }
-    body {
-      margin: 0;
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-      background: var(--bg);
-      color: var(--text);
-      line-height: 1.6;
-    }
-    .container {
-      max-width: 760px;
-      margin: 0 auto;
-      padding: 40px 20px 64px;
-    }
-    header {
-      margin-bottom: 32px;
-    }
-    .badge {
-      display: inline-block;
-      font-size: 12px;
-      font-weight: 700;
-      letter-spacing: 0.08em;
-      text-transform: uppercase;
-      color: var(--accent);
-      margin-bottom: 8px;
-    }
-    h1 {
-      margin: 0 0 12px;
-      font-size: 2.2rem;
-      line-height: 1.2;
-    }
-    p.lead {
-      margin: 0;
-      color: var(--muted);
-      font-size: 1.05rem;
-    }
-    .grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-      gap: 16px;
-      margin: 28px 0;
-    }
-    .card {
-      background: var(--card);
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 20px;
-      text-decoration: none;
-      color: inherit;
-      display: block;
-    }
-    .card:hover {
-      border-color: var(--accent);
-    }
-    .card h2 {
-      margin: 0 0 6px;
-      font-size: 1.1rem;
-      color: var(--accent);
-    }
-    .card p {
-      margin: 0;
-      font-size: 0.92rem;
-      color: var(--muted);
-    }
-    footer {
-      margin-top: 40px;
-      padding-top: 20px;
-      border-top: 1px solid var(--border);
-      font-size: 0.85rem;
-      color: var(--muted);
-    }
-    a { color: var(--accent); }
-  </style>
+  <title>BingeHopper — Smart Streaming Rotation &amp; Watchlist (Coming Soon)</title>
+  <meta name="description" content="Watch More. Pay Less. Rotate Smarter. BingeHopper is a privacy-first streaming rotation & watchlist app for iOS and Android. Coming Soon — currently in testing.">
+  <link rel="icon" type="image/png" href="assets/icon.png">
+  <link rel="stylesheet" href="assets/styles.css">
+  <script src="assets/site.js"></script>
 </head>
 <body>
-  <div class="container">
-    <header>
-      <div class="badge">BingeHopper App</div>
-      <h1>Watch More. Pay Less. Rotate Smarter.</h1>
-      <p class="lead">BingeHopper helps you track TV shows and movies, optimize your streaming subscription rotation, and stay in sync with your household — privately on your own devices.</p>
-    </header>
-
-    <div class="grid">
-      <a class="card" href="support.html">
-        <h2>Support &amp; FAQ &rarr;</h2>
-        <p>Get help with Watchlist, Streaming Rotation, Household Sync, Voice Remote, Backups, and Subscriptions.</p>
-      </a>
-      <a class="card" href="privacy.html">
-        <h2>Privacy Policy &rarr;</h2>
-        <p>Learn how BingeHopper keeps your data local and private on your device.</p>
-      </a>
-      <a class="card" href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">
-        <h2>Terms of Use (EULA) &rarr;</h2>
-        <p>Apple Standard End User License Agreement for iOS subscriptions.</p>
-      </a>
+  <div class="status-banner" role="status">
+    <div class="status-banner-inner">
+      <span class="status-pill"><span class="status-dot"></span>Coming Soon</span>
+      <span><strong>BingeHopper is currently in active testing</strong> and is not yet available for public download on iOS or Android.</span>
     </div>
+  </div>
 
-    <footer>
-      <p>This product uses the TMDB API but is not endorsed or certified by TMDB.</p>
-      <p>&copy; 2026 BingeHopper. All rights reserved.</p>
-    </footer>
+  <header class="site-header">
+    <div class="nav-inner">
+      <a class="brand" href="index.html">
+        <img src="assets/icon.png" alt="BingeHopper icon">
+        <span>BingeHopper</span>
+        <span class="brand-tag">Coming Soon</span>
+      </a>
+      <nav class="nav-links" id="nav-links" aria-label="Primary">
+        <a href="index.html" class="active">Home</a>
+        <a href="screens.html">Sample Screens</a>
+        <a href="examples.html">Use Examples</a>
+        <a href="support.html">Help &amp; FAQs</a>
+        <a href="privacy.html">Privacy</a>
+      </nav>
+      <div class="nav-actions">
+        <button id="theme-toggle" class="icon-btn" type="button">☀️ Light</button>
+        <button id="menu-toggle" class="icon-btn menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links">☰ Menu</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="hero-badges">
+            <span class="badge-chip amber">🚧 Coming Soon — In Closed Testing</span>
+            <span class="badge-chip green">🔒 100% On-Device Privacy</span>
+          </div>
+          <h1>Watch More. Pay Less. Rotate Smarter.</h1>
+          <p class="lead">
+            Stop paying for five streaming services every month when you only have time to watch two.
+            <strong>BingeHopper</strong> pairs a season-by-season watchlist with a smart 30-day subscription rotation planner — privately on your iOS and Android devices.
+          </p>
+
+          <div class="cta-row">
+            <a class="btn btn-primary" href="screens.html">Explore Sample Screens &rarr;</a>
+            <a class="btn btn-secondary" href="examples.html">See Real-World Examples</a>
+            <a class="btn btn-secondary" href="https://github.com/kudave2/bingehopper-site/issues/new?title=Beta%20Testing%20Interest">Request Beta Updates</a>
+          </div>
+
+          <div class="store-badges">
+            <div class="store-pill">
+              <span>🍎</span>
+              <div><strong>App Store (iOS)</strong>Coming Soon — In Testing</div>
+            </div>
+            <div class="store-pill">
+              <span>🤖</span>
+              <div><strong>Google Play (Android)</strong>Coming Soon — In Testing</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div>
+            <div class="phone-frame">
+              <img src="assets/screen-analysis.jpg" alt="BingeHopper Smart Rotation Analysis Playbook" data-lightbox data-caption="Smart Rotation Engine & 30-Day Playbook (Pre-Release Preview)">
+            </div>
+            <div class="phone-caption">Tap screenshot to enlarge · Pre-release preview</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Core Pillars -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Why BingeHopper</span>
+          <h2>Your personal streaming strategist</h2>
+          <p class="lead">Built for real households that want to enjoy every show they care about without bleeding money on idle subscriptions.</p>
+        </div>
+
+        <div class="grid-3">
+          <div class="card">
+            <div class="card-icon">📺</div>
+            <h3>Smart Watchlist &amp; Line Up</h3>
+            <p>Organize TV shows, movies, seasons, specials, and individual episodes with priority levels (Must Watch, Watch Soon, Watch Later) and 1–10 priority weights.</p>
+          </div>
+          <div class="card">
+            <div class="card-icon">🧠</div>
+            <h3>30/60/90-Day Rotation Engine</h3>
+            <p>Switch between Balanced, Must-Watch, and Max Savings modes. Plans around your real watch hours, upcoming air dates, and billing renewal windows.</p>
+          </div>
+          <div class="card">
+            <div class="card-icon">💰</div>
+            <h3>Budget &amp; Sandbox Simulator</h3>
+            <p>Test "what-if" service lineups before subscribing or canceling. Inspect cost-per-hour ($/hr), spot 100% redundant services, and get Wait-for-Finale binge tips.</p>
+          </div>
+          <div class="card">
+            <div class="card-icon">🎙️</div>
+            <h3>Hands-Free Voice Remote</h3>
+            <p>Ask "What should I watch next?", "What's new this week?", "Add a show to my watchlist", or "Which services should I suspend?" from any screen.</p>
+          </div>
+          <div class="card">
+            <div class="card-icon">🏠</div>
+            <h3>Local Wi-Fi Household Sync</h3>
+            <p>Keep family iOS and Android devices in sync peer-to-peer over your home Wi-Fi network — no accounts, no cloud servers, and no subscriptions required to pair.</p>
+          </div>
+          <div class="card">
+            <div class="card-icon">🔐</div>
+            <h3>Private by Design</h3>
+            <p>No logins, no tracking, no ad networks. Your watchlist, ratings, and subscription history stay strictly on your device with portable JSON backups anytime.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Quick Screen Preview Strip -->
+    <section class="section-sm">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">App Preview</span>
+          <h2>A quick look inside BingeHopper</h2>
+          <p class="lead">Click any screen to enlarge, or visit <a href="screens.html">Sample Screens</a> for a full walkthrough.</p>
+        </div>
+
+        <div class="screen-strip">
+          <div class="screen-card">
+            <div class="phone-frame">
+              <img src="assets/screen-watchlist.jpg" alt="Watchlist Screen" data-lightbox data-caption="Watchlist & Line Up — Track TV shows, seasons, specials, and movies">
+            </div>
+            <h3>Watchlist &amp; Line Up</h3>
+            <p>Priority tabs, episode progress, and one-tap launch.</p>
+          </div>
+
+          <div class="screen-card">
+            <div class="phone-frame">
+              <img src="assets/screen-analysis.jpg" alt="Analysis Playbook Screen" data-lightbox data-caption="Smart Rotation Playbook — Goal modes & 30/60/90-day roadmap">
+            </div>
+            <h3>Rotation Playbook</h3>
+            <p>30-day optimal lineup, $/hr value, and binge timing tips.</p>
+          </div>
+
+          <div class="screen-card">
+            <div class="phone-frame">
+              <img src="assets/screen-subscriptions.jpg" alt="Subscriptions and Budget Screen" data-lightbox data-caption="Subscriptions & Budget — Renewal alerts & monthly spend control">
+            </div>
+            <h3>Services &amp; Budget</h3>
+            <p>Track active costs, renewal dates, and pause reminders.</p>
+          </div>
+
+          <div class="screen-card">
+            <div class="phone-frame">
+              <img src="assets/screen-voice.jpg" alt="Voice Remote Screen" data-lightbox data-caption="Hands-Free Voice Remote — Control your watchlist by voice">
+            </div>
+            <h3>Voice Remote</h3>
+            <p>Ask what's next, add titles, or check renewals hands-free.</p>
+          </div>
+
+          <div class="screen-card">
+            <div class="phone-frame">
+              <img src="assets/screen-household.jpg" alt="Household Sync Screen" data-lightbox data-caption="Local Wi-Fi Household Sync — Private peer-to-peer family sharing">
+            </div>
+            <h3>Household Sync</h3>
+            <p>Peer-to-peer sync between iOS &amp; Android on home Wi-Fi.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Planned Tiers -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Planned Launch Tiers</span>
+          <h2>Simple, fair pricing when we launch</h2>
+          <p class="lead">Subject to refinement during testing — designed to pay for itself in your very first month.</p>
+        </div>
+
+        <div class="tier-grid">
+          <div class="tier-card">
+            <span class="badge-chip">Planned Free Tier</span>
+            <h3 style="margin-top:12px;">BingeHopper Basic</h3>
+            <div class="tier-price">$0 <span>/ forever</span></div>
+            <ul class="feature-list">
+              <li>Track up to 10 watchlist titles (movies &amp; TV shows)</li>
+              <li>Manage up to 2 concurrent active streaming services</li>
+              <li>Season &amp; episode tracking + release notifications</li>
+              <li>100% on-device storage &amp; JSON backup/restore</li>
+            </ul>
+          </div>
+
+          <div class="tier-card featured">
+            <span class="badge-chip amber">Planned Premium · Coming Soon</span>
+            <h3 style="margin-top:12px;">BingeHopper Premium</h3>
+            <div class="tier-price">$1.99 <span>/ month (planned)</span></div>
+            <ul class="feature-list">
+              <li>Unlimited watchlist titles &amp; unlimited concurrent services</li>
+              <li>Full 30/60/90-day Rotation Roadmap &amp; Interactive Sandbox</li>
+              <li>Local Wi-Fi Household Sync across iOS &amp; Android</li>
+              <li>Main Viewing Service tracking (YouTube TV, Cable, etc.)</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Coming Soon Notice CTA -->
+    <section class="section-sm">
+      <div class="container">
+        <div class="notice-box">
+          <div>
+            <h3>🚧 Still in Active Testing — Not Yet Publicly Released</h3>
+            <p>BingeHopper is currently undergoing private testing on iOS (TestFlight) and Android. Features, screenshots, and pricing shown on this site are pre-release previews and may evolve before public launch.</p>
+          </div>
+          <a class="btn btn-primary" href="support.html#beta">Beta &amp; Support Info &rarr;</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a class="brand" href="index.html">
+            <img src="assets/icon.png" alt="BingeHopper icon">
+            <span>BingeHopper</span>
+          </a>
+          <p style="margin:8px 0 0; max-width:380px;">
+            Watch More. Pay Less. Rotate Smarter. Currently in closed testing for iOS &amp; Android — coming soon.
+          </p>
+        </div>
+        <div class="footer-links">
+          <a href="index.html">Home</a>
+          <a href="screens.html">Sample Screens</a>
+          <a href="examples.html">Use Examples</a>
+          <a href="support.html">Help &amp; FAQs</a>
+          <a href="privacy.html">Privacy Policy</a>
+          <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Terms (EULA)</a>
+        </div>
+      </div>
+      <div class="footer-legal">
+        <span>This product uses the TMDB API but is not endorsed or certified by TMDB.</span>
+        <span>&copy; 2026 BingeHopper. All rights reserved.</span>
+      </div>
+    </div>
+  </footer>
+
+  <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-label="Screenshot preview">
+    <button class="lightbox-close" id="lightbox-close" type="button" aria-label="Close preview">&times;</button>
+    <div class="lightbox-content">
+      <img id="lightbox-img" src="" alt="">
+      <div class="lightbox-caption" id="lightbox-caption"></div>
+    </div>
   </div>
 </body>
 </html>
