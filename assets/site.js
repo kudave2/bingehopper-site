@@ -87,5 +87,61 @@
         }
       });
     }
+
+    // 5. Launch & Beta Waitlist Form (posts directly to Google Forms)
+    const waitlistForm = document.getElementById('waitlist-form');
+    if (waitlistForm) {
+      const submitBtn = document.getElementById('waitlist-submit');
+      const statusBox = document.getElementById('waitlist-status');
+
+      waitlistForm.addEventListener('submit', async function (e) {
+        e.preventDefault();
+        const emailInput = waitlistForm.querySelector('input[name="entry.2063138561"]');
+        const platformInput = waitlistForm.querySelector('input[name="entry.1201993370"]:checked');
+        const interestInputs = Array.from(waitlistForm.querySelectorAll('input[name="entry.288720358"]:checked'));
+
+        const email = emailInput ? emailInput.value.trim() : '';
+        if (!email || !email.includes('@')) {
+          statusBox.className = 'form-status error';
+          statusBox.textContent = 'Please enter a valid email address.';
+          return;
+        }
+        if (interestInputs.length === 0) {
+          statusBox.className = 'form-status error';
+          statusBox.textContent = 'Please check at least one option (launch notification or beta testing).';
+          return;
+        }
+
+        const params = new URLSearchParams();
+        params.append('entry.2063138561', email);
+        params.append('entry.1201993370', platformInput ? platformInput.value : 'Both');
+        interestInputs.forEach(function (cb) {
+          params.append('entry.288720358', cb.value);
+        });
+
+        submitBtn.disabled = true;
+        submitBtn.textContent = 'Submitting...';
+        statusBox.className = 'form-status';
+        statusBox.textContent = '';
+
+        try {
+          await fetch(waitlistForm.action, {
+            method: 'POST',
+            mode: 'no-cors',
+            headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+            body: params.toString()
+          });
+          waitlistForm.reset();
+          statusBox.className = 'form-status success';
+          statusBox.textContent = "✓ You're on the list! Thanks for signing up — we'll only reach out about BingeHopper's launch or beta testing.";
+        } catch (err) {
+          statusBox.className = 'form-status error';
+          statusBox.textContent = 'Could not submit right now (a browser blocker may have blocked Google Forms). Please try the direct Google Form link below.';
+        } finally {
+          submitBtn.disabled = false;
+          submitBtn.textContent = 'Join Waitlist';
+        }
+      });
+    }
   });
 })();

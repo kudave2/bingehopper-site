@@ -54,9 +54,9 @@
           </p>
 
           <div class="cta-row">
-            <a class="btn btn-primary" href="screens.html">Explore Sample Screens &rarr;</a>
+            <a class="btn btn-primary" href="#waitlist">Join Launch &amp; Beta Waitlist &rarr;</a>
+            <a class="btn btn-secondary" href="screens.html">Explore Sample Screens</a>
             <a class="btn btn-secondary" href="examples.html">See Real-World Examples</a>
-            <a class="btn btn-secondary" href="https://github.com/kudave2/bingehopper-site/issues/new?title=Beta%20Testing%20Interest">Request Beta Updates</a>
           </div>
 
           <div class="store-badges">
@@ -212,6 +212,90 @@
               <li>Main Viewing Service tracking (YouTube TV, Cable, etc.)</li>
             </ul>
           </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Launch & Beta Waitlist -->
+    <section class="section" id="waitlist">
+      <div class="container">
+        <div class="waitlist-card">
+          <span class="badge-chip amber">📬 Optional Launch &amp; Beta Sign-Up</span>
+          <h2 style="margin-top:12px;">Get notified when BingeHopper goes live</h2>
+          <p class="lead" style="font-size:0.98rem;">
+            Sign up to be notified on launch day — or volunteer as an early beta tester.
+            <strong>Beta testers are never charged a monthly subscription fee during testing</strong> (billing only begins if you choose Premium after public launch).
+          </p>
+
+          <form
+            id="waitlist-form"
+            class="waitlist-form"
+            action="https://docs.google.com/forms/d/e/1FAIpQLScQ9R5Dkj-8KjT0leaNvcl6h6x6XCpkNo9zI503xfxQglKkYQ/formResponse"
+            method="POST"
+            novalidate
+          >
+            <div>
+              <label class="form-label" for="waitlist-email">Email Address</label>
+              <input
+                id="waitlist-email"
+                class="form-input"
+                type="email"
+                name="entry.2063138561"
+                placeholder="you@example.com"
+                autocomplete="email"
+                required
+              >
+            </div>
+
+            <div>
+              <span class="form-label">Your Platform</span>
+              <div class="pill-group" role="radiogroup" aria-label="Platform">
+                <label class="pill-option">
+                  <input type="radio" name="entry.1201993370" value="iOS" checked>
+                  <span>🍎 iOS (iPhone / iPad)</span>
+                </label>
+                <label class="pill-option">
+                  <input type="radio" name="entry.1201993370" value="Android">
+                  <span>🤖 Android</span>
+                </label>
+                <label class="pill-option">
+                  <input type="radio" name="entry.1201993370" value="Both">
+                  <span>📱 Both</span>
+                </label>
+              </div>
+            </div>
+
+            <div>
+              <span class="form-label">How would you like to hear from us?</span>
+              <div class="checkbox-list">
+                <label class="checkbox-option">
+                  <input type="checkbox" name="entry.288720358" value="Notify me when BingeHopper goes live" checked>
+                  <div>
+                    <strong>Notify me when BingeHopper goes live</strong>
+                    <small>A one-time launch announcement when BingeHopper hits the App Store &amp; Google Play.</small>
+                  </div>
+                </label>
+                <label class="checkbox-option">
+                  <input type="checkbox" name="entry.288720358" value="I'm interested in being a beta tester (free during testing — no subscription fee until launch)">
+                  <div>
+                    <strong>I'm interested in being a beta tester</strong>
+                    <small>Free during testing — no monthly subscription fee until the app goes live.</small>
+                  </div>
+                </label>
+              </div>
+            </div>
+
+            <div id="waitlist-status" class="form-status" role="status" aria-live="polite"></div>
+
+            <div>
+              <button id="waitlist-submit" class="btn btn-primary" type="submit">Join Waitlist</button>
+              <p class="form-footnote">
+                100% voluntary — your email is used only for BingeHopper launch or beta updates and is never sold or shared.
+                See our <a href="privacy.html">Privacy Policy</a>.
+                Prefer not to use the embedded form? <a href="https://docs.google.com/forms/d/e/1FAIpQLScQ9R5Dkj-8KjT0leaNvcl6h6x6XCpkNo9zI503xfxQglKkYQ/viewform" target="_blank" rel="noopener">Open Google Form directly &rarr;</a>
+              </p>
+            </div>
+          </form>
         </div>
       </div>
     </section>
