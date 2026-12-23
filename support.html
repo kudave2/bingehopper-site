@@ -94,7 +94,7 @@
       </div>
 
       <div class="faq-search-wrap">
-        <input type="search" id="faq-search" class="faq-search" placeholder="Search FAQs (e.g., specials, rotation, household sync, backup, beta)..." aria-label="Search FAQs">
+        <input type="search" id="faq-search" class="faq-search" placeholder="Search FAQs (e.g., yes but, theaters, specials, rotation, household sync, backup)..." aria-label="Search FAQs">
       </div>
 
       <p id="faq-empty" style="display:none; color:var(--muted); text-align:center; padding:24px 0;">
@@ -137,7 +137,16 @@
       <details class="faq-item">
         <summary>What happens when I finish a season of a TV show?</summary>
         <div class="faq-body">
-          <p>Completed seasons automatically move to your <strong>Watched</strong> tab archive, while any unwatched or upcoming seasons remain visible under <strong>TV Shows</strong> and <strong>Line Up</strong>.</p>
+          <p>Swipe right on any episode or movie to mark it watched (with a title toast and instant <strong>Undo</strong>). Completed seasons automatically move to your <strong>Watched</strong> tab archive, while unwatched or upcoming seasons remain visible under <strong>TV Shows</strong> and <strong>Line Up</strong>.</p>
+          <p>Deleting unwatched seasons from <strong>TV Shows</strong> never erases your completed Watched history or analytics &mdash; removing items directly from the <strong>Watched</strong> tab shows a confirmation warning first.</p>
+        </div>
+      </details>
+
+      <details class="faq-item">
+        <summary>How does the &ldquo;Let&rsquo;s Go to the Movies!&rdquo; tab work?</summary>
+        <div class="faq-body">
+          <p>The <strong>Movies</strong> screen has two tabs: <strong>Full Movie List</strong> (titles streaming on subscriptions, which drive your rotation plan) and <strong>&ldquo;Let&rsquo;s Go to the Movies!&rdquo;</strong> (date-night and theatrical picks badged as <em>In Theaters</em>, <em>Opens [Date]</em>, or <em>Rent / Buy</em> with posters and quick <strong>Showtimes</strong> links).</p>
+          <p>Theatrical and Rent/Buy picks are excluded from subscription optimization math until they hit a streaming service, at which point BingeHopper automatically promotes them into your Full Movie List with your priority intact. You can also tap <strong>Seen It</strong>, <strong>Wait for Streaming</strong>, or <strong>Back to Theaters</strong> anytime.</p>
         </div>
       </details>
 
@@ -158,19 +167,28 @@
         </div>
       </details>
 
+      <details class="faq-item">
+        <summary>What is the &ldquo;YES, BUT&hellip;&rdquo; Must-Watch Override?</summary>
+        <div class="faq-body">
+          <p>With <strong>&ldquo;YES, BUT&hellip;&rdquo;</strong> (Premium), you can lock up to 3 <em>Must Watch</em> or <em>Watch Soon</em> shows or movies directly into your next 30-day Optimal Plan &mdash; even if they aren&rsquo;t in the lowest-cost rotation. Before you confirm, BingeHopper previews the exact monthly net cost change plus <strong>Adds:</strong> and <strong>Replaces:</strong> trade-offs.</p>
+          <p>Overrides display a &#10084;&#65039; badge on your 30-day timeline, flow automatically into your <strong>Rotation Sandbox</strong> and <strong>30/60/90-day Roadmap</strong> (so they aren&rsquo;t duplicated in Month 2), sync over Household Wi-Fi, and auto-expire after 30 days.</p>
+        </div>
+      </details>
+
       <div class="faq-category">Household Sync, Voice Remote &amp; Backups</div>
 
       <details class="faq-item">
         <summary>How does Household Sync work?</summary>
         <div class="faq-body">
-          <p>Connect both devices to the same Wi-Fi network and open <em>Profile &rarr; Household Sync</em>. One device acts as the <strong>Host</strong> and displays a pairing code; the other device joins as a <strong>Member</strong>. Watchlist updates and streaming schedules then sync directly peer-to-peer over your local Wi-Fi — across both iOS and Android.</p>
+          <p>Connect both devices to the same Wi-Fi network and open <em>Profile &rarr; Household Sync</em>. One device acts as the <strong>Host</strong> and displays a pairing code. You can pair 1 dedicated <strong>Owner Co-Host</strong> device (your own second phone or tablet, with full Subscriptions &amp; Profile editing) plus up to <strong>2 family Member</strong> devices without consuming a Member slot.</p>
+          <p>Watchlist updates, watched episodes, active streaming services, and <strong>&ldquo;YES, BUT&hellip;&rdquo;</strong> overrides sync directly peer-to-peer over your local Wi-Fi &mdash; across both iOS and Android.</p>
         </div>
       </details>
 
       <details class="faq-item">
         <summary>How do I back up or transfer my Watchlist between iOS and Android?</summary>
         <div class="faq-body">
-          <p>Go to <em>Profile &rarr; Data Backup</em> and choose <strong>Export JSON</strong>. Save the <code>.json</code> file and use <strong>Import JSON</strong> on your other iOS or Android device.</p>
+          <p>Go to <em>Profile &rarr; Data Backup</em>. Choose <strong>JSON Backup (Merge / Upsert)</strong> to transfer or combine libraries with human-readable JSON (large imports run smoothly with a live progress bar so the app stays responsive), or choose <strong>Encrypted Backup (Full Replace)</strong> for a password-protected snapshot that completely replaces a device&rsquo;s library on restore.</p>
         </div>
       </details>
 
@@ -186,8 +204,8 @@
       <details class="faq-item">
         <summary>What is included in Basic (Free) vs. BingeHopper Premium?</summary>
         <div class="faq-body">
-          <p><strong>Basic (Free):</strong> Track up to 15 active (unwatched) watchlist titles with unlimited Watched history, track up to 5 active streaming services, view your 30-day Optimal Plan (Balanced mode, Goal pace) with headline monthly savings, and use Personalized Recommendations, Conversational Voice Remote, New Episode / Release Alerts, and JSON Backup/Restore.</p>
-          <p><strong>BingeHopper Premium ($1.99/mo or $14.99/yr — planned 14-day free trial):</strong> Unlimited active watchlist titles and streaming services, 60- &amp; 90-day Rotation Roadmap, Must-Watch &amp; Max Savings Goal Modes, Actual &amp; Binge Watch Pace toggles, Interactive Rotation Sandbox, Wait-for-Finale &amp; Redundancy Alerts, Proactive Renewal Push Alerts, Local Wi-Fi Household Sync, and Live TV / Main Viewing Service tracking (with automatic broadcast &amp; cable network recognition for YouTube TV, DirecTV Stream, Fubo, Sling, and Hulu + Live TV).</p>
+          <p><strong>Basic (Free):</strong> Track up to 15 active (unwatched) watchlist titles with unlimited Watched history, track up to 5 active streaming services, use the <strong>&ldquo;Let&rsquo;s Go to the Movies!&rdquo;</strong> theatrical &amp; Rent/Buy tab, actor/cast search, and swipe-to-watch with instant <strong>Undo</strong>, view your 30-day Optimal Plan (Balanced mode, Goal pace) with headline monthly savings, and use Personalized Recommendations, Conversational Voice Remote, New Episode / Release Alerts, and JSON/Encrypted Backup &amp; Restore.</p>
+          <p><strong>BingeHopper Premium ($1.99/mo or $14.99/yr &mdash; planned 14-day free trial):</strong> Unlimited active watchlist titles and streaming services, <strong>&ldquo;YES, BUT&hellip;&rdquo;</strong> 30-day Must-Watch overrides (up to 3 pinned titles with live Adds/Replaces cost trade-offs), 60- &amp; 90-day Rotation Roadmap, Must-Watch &amp; Max Savings Goal Modes, Actual &amp; Binge Watch Pace toggles, Interactive Rotation Sandbox, Wait-for-Finale &amp; Redundancy Alerts, Proactive Renewal Push Alerts, Local Wi-Fi Household Sync (1 Owner Co-Host + 2 family Member slots), and Live TV / Main Viewing Service tracking (with automatic broadcast &amp; cable network recognition for YouTube TV, DirecTV Stream, Fubo, Sling, and Hulu + Live TV).</p>
           <p>If a trial or Premium subscription ever ends, your watchlist and services are <strong>never deleted</strong> — you simply stay in read/watch mode above the Basic cap until you re-subscribe or finish/trim active items.</p>
         </div>
       </details>
