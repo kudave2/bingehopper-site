@@ -11,9 +11,20 @@
     btn.setAttribute('aria-label', theme === 'light' ? 'Switch to dark mode' : 'Switch to light mode');
   }
 
+  function syncThemedScreens(theme) {
+    document.querySelectorAll('img[data-light-src]').forEach(function (img) {
+      const target = theme === 'light' ? img.getAttribute('data-light-src') : img.getAttribute('data-dark-src');
+      if (target && img.getAttribute('src') !== target) {
+        img.setAttribute('src', target);
+      }
+    });
+  }
+
   document.addEventListener('DOMContentLoaded', function () {
+    const activeTheme = document.documentElement.getAttribute('data-theme');
     const themeBtn = document.getElementById('theme-toggle');
-    updateThemeButton(themeBtn, document.documentElement.getAttribute('data-theme'));
+    updateThemeButton(themeBtn, activeTheme);
+    syncThemedScreens(activeTheme);
 
     if (themeBtn) {
       themeBtn.addEventListener('click', function () {
@@ -22,6 +33,7 @@
         document.documentElement.setAttribute('data-theme', next);
         localStorage.setItem('bh-theme', next);
         updateThemeButton(themeBtn, next);
+        syncThemedScreens(next);
       });
     }
 
