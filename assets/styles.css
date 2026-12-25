@@ -565,6 +565,10 @@ h3 {
   justify-content: center;
 }
 
+.showcase-row > div {
+  min-width: 0;
+}
+
 .feature-list {
   list-style: none;
   padding: 0;
@@ -574,18 +578,20 @@ h3 {
 }
 
 .feature-list li {
-  display: flex;
-  align-items: flex-start;
-  gap: 10px;
+  position: relative;
+  padding-left: 24px;
   color: var(--text);
   font-size: 0.95rem;
+  line-height: 1.6;
 }
 
 .feature-list li::before {
   content: "✓";
+  position: absolute;
+  left: 0;
+  top: 0;
   color: var(--accent-2);
   font-weight: 800;
-  flex-shrink: 0;
 }
 
 /* Use Example Scenario Cards (examples.html) */
