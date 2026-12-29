@@ -17,8 +17,9 @@
   <meta name="twitter:description" content="Save money on streaming services with a privacy-first 30/60/90-day rotation planner and universal watchlist for iOS and Android.">
   <meta name="twitter:image" content="https://bingehopper.com/assets/icon.png">
   <link rel="icon" type="image/png" href="assets/icon.png">
-  <link rel="stylesheet" href="assets/styles.css?v=3">
-  <script src="assets/site.js?v=2"></script>
+  <link rel="stylesheet" href="assets/styles.css?v=4">
+  <script src="assets/site.js?v=3"></script>
+  <script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -286,10 +287,14 @@
           <form
             id="waitlist-form"
             class="waitlist-form"
-            action="https://docs.google.com/forms/d/e/1FAIpQLScQ9R5Dkj-8KjT0leaNvcl6h6x6XCpkNo9zI503xfxQglKkYQ/formResponse"
+            data-apps-script-url="https://script.google.com/macros/s/AKfycbwcwmFi6LNhGlg2cnXh28xY6HTrt5fugV2dfZpPrUKwHkKk_56h6d3iAgj9I-FPX8jm/exec"
             method="POST"
             novalidate
           >
+            <div class="hp-field" aria-hidden="true">
+              <label for="waitlist-website">Website</label>
+              <input id="waitlist-website" type="text" name="website" tabindex="-1" autocomplete="off">
+            </div>
             <div>
               <label class="form-label" for="waitlist-email">Email Address</label>
               <input
@@ -341,14 +346,27 @@
               </div>
             </div>
 
+            <div class="turnstile-wrap">
+              <span class="form-label">Verify You&rsquo;re Human</span>
+              <div
+                id="waitlist-turnstile"
+                class="cf-turnstile"
+                data-sitekey="0x4AAAAAAHG1Qs6kkcKLNN6t"
+                data-theme="auto"
+                data-callback="onTurnstileSuccess"
+                data-expired-callback="onTurnstileExpired"
+                data-error-callback="onTurnstileError"
+              ></div>
+            </div>
+
             <div id="waitlist-status" class="form-status" role="status" aria-live="polite"></div>
 
             <div>
               <button id="waitlist-submit" class="btn btn-primary" type="submit">Join Waitlist</button>
               <p class="form-footnote">
-                100% voluntary — your email is used only for BingeHopper launch or beta updates and is never sold or shared.
+                100% voluntary &mdash; we&rsquo;ll send a one-time confirmation email so you can verify you&rsquo;re human and lock in your spot. Your email is used only for BingeHopper launch or beta updates and is never sold or shared.
                 See our <a href="privacy.html">Privacy Policy</a>.
-                Prefer not to use the embedded form? <a href="https://docs.google.com/forms/d/e/1FAIpQLScQ9R5Dkj-8KjT0leaNvcl6h6x6XCpkNo9zI503xfxQglKkYQ/viewform" target="_blank" rel="noopener">Open Google Form directly &rarr;</a>
+                Having trouble? Reach out via our <a href="support.html#beta">Support page</a>.
               </p>
             </div>
           </form>

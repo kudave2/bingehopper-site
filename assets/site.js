@@ -100,20 +100,56 @@
       });
     }
 
-    // 5. Launch & Beta Waitlist Form (posts directly to Google Forms)
+    // 5. Launch & Beta Waitlist Form (Honeypot + Timing + Cloudflare Turnstile + Double Opt-In Apps Script)
     const waitlistForm = document.getElementById('waitlist-form');
     if (waitlistForm) {
       const submitBtn = document.getElementById('waitlist-submit');
       const statusBox = document.getElementById('waitlist-status');
+      const formLoadedAt = Date.now();
+      let turnstileToken = '';
+
+      window.onTurnstileSuccess = function (token) {
+        turnstileToken = token || '';
+      };
+      window.onTurnstileExpired = function () {
+        turnstileToken = '';
+      };
+      window.onTurnstileError = function () {
+        turnstileToken = '';
+      };
+
+      function resetTurnstile() {
+        turnstileToken = '';
+        if (window.turnstile && typeof window.turnstile.reset === 'function') {
+          window.turnstile.reset();
+        }
+      }
 
       waitlistForm.addEventListener('submit', async function (e) {
         e.preventDefault();
+        const honeypotInput = waitlistForm.querySelector('#waitlist-website');
         const emailInput = waitlistForm.querySelector('input[name="entry.2063138561"]');
         const platformInput = waitlistForm.querySelector('input[name="entry.1201993370"]:checked');
         const interestInputs = Array.from(waitlistForm.querySelectorAll('input[name="entry.288720358"]:checked'));
 
+        // Silent drop for automated bots filling the hidden honeypot field
+        if (honeypotInput && honeypotInput.value.trim() !== '') {
+          waitlistForm.reset();
+          resetTurnstile();
+          statusBox.className = 'form-status success';
+          statusBox.textContent = "✓ Almost done! Check your email for a confirmation link to verify you're human and lock in your spot.";
+          return;
+        }
+
+        const elapsedMs = Date.now() - formLoadedAt;
+        if (elapsedMs < 2000) {
+          statusBox.className = 'form-status error';
+          statusBox.textContent = 'Please wait a moment and try submitting again.';
+          return;
+        }
+
         const email = emailInput ? emailInput.value.trim() : '';
-        if (!email || !email.includes('@')) {
+        if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
           statusBox.className = 'form-status error';
           statusBox.textContent = 'Please enter a valid email address.';
           return;
@@ -124,12 +160,20 @@
           return;
         }
 
-        const params = new URLSearchParams();
-        params.append('entry.2063138561', email);
-        params.append('entry.1201993370', platformInput ? platformInput.value : 'Both');
-        interestInputs.forEach(function (cb) {
-          params.append('entry.288720358', cb.value);
-        });
+        const turnstileResponseInput = waitlistForm.querySelector('input[name="cf-turnstile-response"]');
+        const token = turnstileToken || (turnstileResponseInput ? turnstileResponseInput.value.trim() : '');
+        if (!token) {
+          statusBox.className = 'form-status error';
+          statusBox.textContent = 'Please complete the human verification check above.';
+          return;
+        }
+
+        const endpoint = (waitlistForm.getAttribute('data-apps-script-url') || '').trim();
+        if (!endpoint || endpoint.indexOf('REPLACE_WITH_') !== -1) {
+          statusBox.className = 'form-status error';
+          statusBox.textContent = 'Waitlist signup is being configured. Please check back shortly or reach out on our Support page.';
+          return;
+        }
 
         submitBtn.disabled = true;
         submitBtn.textContent = 'Submitting...';
@@ -137,18 +181,35 @@
         statusBox.textContent = '';
 
         try {
-          await fetch(waitlistForm.action, {
+          const response = await fetch(endpoint, {
             method: 'POST',
-            mode: 'no-cors',
-            headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
-            body: params.toString()
+            redirect: 'follow',
+            headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+            body: JSON.stringify({
+              email: email,
+              platform: platformInput ? platformInput.value : 'Both',
+              interests: interestInputs.map(function (cb) { return cb.value; }),
+              turnstileToken: token,
+              website: '',
+              elapsedMs: elapsedMs
+            })
           });
-          waitlistForm.reset();
-          statusBox.className = 'form-status success';
-          statusBox.textContent = "✓ You're on the list! Thanks for signing up — we'll only reach out about BingeHopper's launch or beta testing.";
+          const data = await response.json();
+
+          if (response.ok && data && data.ok) {
+            waitlistForm.reset();
+            resetTurnstile();
+            statusBox.className = 'form-status success';
+            statusBox.textContent = data.message || ("✓ Almost done! We sent a confirmation email to " + email + " — click the link inside to verify you're human and lock in your spot.");
+          } else {
+            resetTurnstile();
+            statusBox.className = 'form-status error';
+            statusBox.textContent = (data && data.error) || 'Could not complete signup right now. Please try again.';
+          }
         } catch (err) {
+          resetTurnstile();
           statusBox.className = 'form-status error';
-          statusBox.textContent = 'Could not submit right now (a browser blocker may have blocked Google Forms). Please try the direct Google Form link below.';
+          statusBox.textContent = 'Could not complete signup right now. Please check your connection and try again, or visit our Support page.';
         } finally {
           submitBtn.disabled = false;
           submitBtn.textContent = 'Join Waitlist';
