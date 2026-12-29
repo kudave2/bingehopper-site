@@ -181,14 +181,16 @@ a:hover {
 
 .brand-wordmark {
   display: inline-flex;
-  align-items: baseline;
+  align-items: center;
   font-weight: 800;
   font-size: 1.18rem;
   letter-spacing: -0.025em;
-  line-height: 1;
+  line-height: 1.28;
 }
 
 .brand-binge {
+  display: inline-block;
+  padding: 2px 0 3px;
   background: linear-gradient(180deg, #0d5aa6 0%, #003366 56%, #001f40 100%);
   -webkit-background-clip: text;
   background-clip: text;
@@ -197,6 +199,8 @@ a:hover {
 }
 
 .brand-hopper {
+  display: inline-block;
+  padding: 2px 0 3px;
   background: linear-gradient(180deg, #22d68b 0%, #00aa66 55%, #007546 100%);
   -webkit-background-clip: text;
   background-clip: text;
